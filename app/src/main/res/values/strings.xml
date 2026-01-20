@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Story App</string>
+    <string name="signup">Signup</string>
+    <string name="login">Login</string>
+    <string name="message_welcome_page">Storytelling For Submission with upload Picture.</string>
+    <string name="title_welcome_page">Welcome to StoryApp!</string>
+    <string name="title_signup_page">Complete your data below</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="message_login_page">Enter your data first</string>
+    <string name="title_login_page">Are you ready to share your story?</string>
+    <string name="name">Name</string>
+    <string name="logout">Exit</string>
+    <string name="add_Story_text">Button Add Story</string>
+    <string name="story_image">Image Story</string>
+    <string name="alert_invalid_email">Email Invalid</string>
+    <string name="tanggal_dibuat">Created At</string>
+    <string name="nama_pengarang">Author Name</string>
+    <string name="deskripsi_cerita">Story Description</string>
+    <string name="detailStory">Detail Story</string>
+    <string name="upload">Upload\n</string>
+    <string name="description">description</string>
+    <string name="image_preview">Image Preview</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="empty_image_warning">Image must not be empty</string>
+    <string name="multiLanguage">Language Settings</string>
+    <string name="exitConfirm">Exit Confirmation</string>
+    <string name="exit">Are you sure you want to quit?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="emptyStory">Empty story list</string>
+    <string name="emailValidation">Email must be filled in</string>
+    <string name="nameValidation">Name must be filled in</string>
+    <string name="passwordValidation">Password must be filled in</string>
+    <string name="successLogin">Successful Login</string>
+    <string name="next">Next</string>
+    <string name="account_created_message">Account with %1$s is ready. Lets login and start sharing stories.</string>
+    <string name="registerFailed">Registration failed, please try again!!!</string>
+    <string name="successUpload">Upload successful</string>
+    <string name="succesStoryUpload">Story uploaded successfully</string>
+    <string name="tokenToast">Token is not available</string>
+
+    <string name="menu_maps">Menu Maps</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="include_location">Include Location</string>
+</resources>
